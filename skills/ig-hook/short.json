@@ -1,0 +1,97 @@
+{
+  "version": "1.0",
+  "note": "Text-over-footage formats for Reels with no voice (3 to 15 seconds) and for a carousel cover over a photo. The footage carries the mood; the text carries the point. Each format says what it is for and how it gets ruined. The 26 spoken formulas in ../ig-reel/hooks.json also work here: use their on_screen versions.",
+  "rules": [
+    "The hook card is on screen at frame 1. Six words or fewer.",
+    "A 3 to 7 second Reel is one card, or a hook and a payoff. Never three.",
+    "The text says what the picture cannot. If the card describes the footage, delete it.",
+    "Let the last card lead back into the first, so the replay reads as one thought.",
+    "Stock footage shows strangers. Never present them as your customers, your family or your results."
+  ],
+  "formats": [
+    {
+      "id": 1, "name": "POV",
+      "template": "POV: {a moment the viewer has lived, in their words}",
+      "cards": ["POV: it's 8:47 and they want one more"],
+      "best_for": "Relatable footage of an ordinary moment. The viewer supplies the rest.",
+      "trap": "A POV nobody has lived. 'POV: you optimised your workflow' is an ad, not a moment."
+    },
+    {
+      "id": 2, "name": "Night 1 vs Night 400",
+      "template": "{Thing} night 1 / {Thing} night {big number}",
+      "cards": ["Bedtime story, night 1", "Bedtime story, night 400"],
+      "best_for": "Two-card loops where the footage stays calm and the number does the joke.",
+      "trap": "A small number. Night 1 vs night 3 is not a joke, it is a Tuesday."
+    },
+    {
+      "id": 3, "name": "Me, Also Me",
+      "template": "Me: {a promise} / Also me: {breaking it}",
+      "cards": ["Me: lights out at 8", "Also me, at 9:15: okay, ONE more"],
+      "best_for": "Self-deprecating honesty. Works best when the footage shows the second card.",
+      "trap": "A promise nobody makes. The first card has to be the line the viewer has said out loud."
+    },
+    {
+      "id": 4, "name": "The Unfinished Sentence",
+      "template": "{The start of a thought that only lands with the last word}...",
+      "cards": ["The book they ask for every single night is..."],
+      "best_for": "Three to five second loops. The replay is the payoff, so people watch twice.",
+      "trap": "No ending at all. The caption or the second card has to finish it, or it reads as a cut-off."
+    },
+    {
+      "id": 5, "name": "One-Line Confession",
+      "template": "I {did a small thing parents secretly do}.",
+      "cards": ["I skip pages. They always notice."],
+      "best_for": "A single card on slow footage. Honesty holds people longer than tips.",
+      "trap": "A humblebrag. 'I read to my kids too much' confesses nothing."
+    },
+    {
+      "id": 6, "name": "Said No Parent Ever",
+      "template": "\"{The opposite of what everyone says}\" - said no {audience} ever",
+      "cards": ["\"Just one story tonight\"", "said no kid ever"],
+      "best_for": "Chaos footage: a toddler emptying a shelf, a pillow fight at lights out.",
+      "trap": "It is a worn format. Only use it when the quoted line is sharp and specific."
+    },
+    {
+      "id": 7, "name": "The Number Card",
+      "template": "{One real number}. {What it means in five words}.",
+      "cards": ["5 stories a month. Free."],
+      "best_for": "Calm b-roll where a single checkable fact is the whole point.",
+      "trap": "An invented number. If it is not on the record, it does not go on the card."
+    },
+    {
+      "id": 8, "name": "Rule Of The House",
+      "template": "House rule: {a rule}. Exception: {the real rule}.",
+      "cards": ["House rule: one book", "Exception: if it's about them"],
+      "best_for": "Two cards that reveal the habit behind the rule.",
+      "trap": "A rule with no exception. The second card is the hook, not the first."
+    },
+    {
+      "id": 9, "name": "The Question They Ask",
+      "template": "\"{The exact question a kid or customer asks}\"",
+      "cards": ["\"Can I be in the story?\""],
+      "best_for": "Kid-perspective footage. The question in their words beats any claim.",
+      "trap": "A question you wish they asked. It has to be the one they actually say."
+    },
+    {
+      "id": 10, "name": "Wait For It",
+      "template": "{Setup} / {the turn, timed to the moment in the footage}",
+      "cards": ["The calm before bedtime", "...lasted four seconds"],
+      "best_for": "Footage with a change in it: books falling, a kid jumping in. Time card two to the change.",
+      "trap": "Footage with no change. Then the second card promises something the clip never delivers."
+    },
+    {
+      "id": 11, "name": "Swap One Word",
+      "template": "Not {the expected thing}. {The specific thing}.",
+      "cards": ["Not a bedtime story.", "THEIR bedtime story."],
+      "best_for": "Product-adjacent hooks where one word carries the difference.",
+      "trap": "Swapping for an adjective. 'Not a story. A better story.' says nothing."
+    },
+    {
+      "id": 12, "name": "Cover: The List Promise",
+      "template": "{Number} {things} {for a specific person or moment}",
+      "cards": ["7 bedtime stalls, ranked"],
+      "best_for": "A carousel cover over a calm photo. The number tells them the swipe is short.",
+      "trap": "A list the slides do not deliver in order, or a number too big to swipe through."
+    }
+  ]
+}
