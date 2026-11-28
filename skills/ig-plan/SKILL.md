@@ -95,6 +95,14 @@ ENGAGE  (5 reach / 3 peers / 2 buyers)
 Say "write Tuesday" and I will draft it.
 ```
 
+Name each post's **post type** in its line (the Buffer tag from
+`~/.claude/instagram/post-types.md`: Story carousel, Narrated story, Guide,
+Make, Tips), so the draft is tagged and posts can be compared by type later.
+For InkStak, run `node scripts/social/ig-report.mjs` in the InkStak repo
+before planning. It prints sign-ups over chance by post type, time of day and
+weekday. Those tables outrank general timing advice: plan more of what beats
+chance, and say which rows the plan leans on.
+
 Write the plan to `~/.claude/instagram/plan.md` so the other skills can read
 it. Nothing is scheduled or posted anywhere. This is a plan and the user runs
 it.

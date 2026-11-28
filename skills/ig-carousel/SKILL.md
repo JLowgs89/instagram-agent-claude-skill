@@ -28,6 +28,8 @@ If the idea is one claim, it is neither. Hand it to `/ig-reel` and say so.
 
 ## Structure
 
+A cover line laid over a photo: write it with `/ig-hook --kind cover`.
+
 6 to 10 slides. The cap is 20 and 20 is almost always a book nobody finishes.
 Under 5 and the swipe never starts.
 
@@ -101,3 +103,19 @@ Caption: Job B, hook in line 1, one ask, 3 tags.
 ```
 
 Nothing is uploaded. The user posts it.
+
+**If it goes into Buffer** (only when the user asks for a draft), the draft gets
+its **post-type tag**. `~/.claude/instagram/post-types.md` has the types (Guide,
+Make, Tips, Story carousel, Narrated story) and where the tag ids are. Tag it
+before it goes out: Buffer cannot re-tag a sent post. A list carousel that fits
+no type is asked about, never guessed.
+
+**A Reel version beside it** (Justin, 2026-11-16: carousels with music added
+later never reach the Reels tab). For InkStak, every carousel in Buffer gets a
+twin Reel: `node scripts/social/carousel-reels.mjs plan`, then `build`, `host`
+and `draft` (in the InkStak repo). The Reel holds each slide long enough to read,
+with "SWIPE" painted out, and copies the carousel's caption, tags and schedule
+(5 minutes after a scheduled one). The music is Instagram's own licensed track,
+attached through Buffer (`metadata.instagram.audio`; Justin's picks are Giulio
+Cercato's songs, in `SONG_LIBRARY`), never baked into the file. Run `plan` again
+after new carousels go in: a song is fixed once its post exists.

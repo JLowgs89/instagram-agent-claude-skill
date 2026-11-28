@@ -96,7 +96,15 @@ Reply "yes" to log it, or tell me what to change.
 posts it. On "yes", append to `~/.claude/instagram/log.md` with the date, the
 hook formula used and the first line, so `/ig-audit` has a history later.
 
+If the user later asks for a Buffer draft of the Reel, it gets its post-type
+tag first (`~/.claude/instagram/post-types.md`). A story read aloud is
+**Narrated story**. A talking or text Reel fits no type yet, so ask rather than
+pick one.
+
 ## On-screen text is a separate script
+
+Text over footage or a photo with no voice at all (stock clips, b-roll, a
+3 to 7 second loop): that is `/ig-hook`.
 
 Write it separately, every time. It is read before it is heard.
 

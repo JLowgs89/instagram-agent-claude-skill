@@ -95,3 +95,7 @@ After: everyone who votes Yes gets a reply. That is the whole funnel.
 ```
 
 Nothing is posted. The user posts it.
+
+A Story frame drafted in Buffer gets a post-type tag like any post
+(`~/.claude/instagram/post-types.md`). None of the current types fits a Story
+frame, so ask which to use.

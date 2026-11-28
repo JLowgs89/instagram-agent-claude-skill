@@ -27,6 +27,13 @@ Ask for whichever the user has:
 Also read `~/.claude/instagram/log.md` if it exists, since it records which
 hook formula each post used.
 
+For InkStak, run `node scripts/social/ig-report.mjs --posts 10` in the
+InkStak repo instead of asking for screenshots. It prints the admin app's
+**Instagram** page: the sign-ups after each post against chance, by post type
+(the Buffer tags in `~/.claude/instagram/post-types.md`), character, time of day
+and day of the week, and the 10 best and worst posts. Sign-ups are the result
+that matters: rank post types by "Extra" there before ranking by views.
+
 ## What to actually measure
 
 Raw views is the least useful number on the page, because it is mostly a
